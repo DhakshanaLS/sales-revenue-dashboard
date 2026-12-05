@@ -1,0 +1,17 @@
+order_id,date,product,category,region,channel,segment,units,unit_price,revenue,cost,profit
+ORD-5001,2026-01-14,ProBook X1 Workstation,Electronics,North America,Enterprise Sales,Enterprise,8,1499,11992,6955,5037
+ORD-5002,2026-01-22,CloudSuite Enterprise License,Software & SaaS,Europe,Direct Web,Mid-Market,12,420,5040,907,4133
+ORD-5003,2026-02-05,ErgoMesh Executive Chair,Office Furniture,Asia Pacific,Partner Retail,SMB,5,540,2700,1404,1296
+ORD-5004,2026-02-19,Thunderbolt 4 Dock Hub,Accessories,North America,Marketplace,SMB,15,185,2775,1221,1554
+ORD-5005,2026-03-08,Analytics Pro Annual Seat,Software & SaaS,Europe,Enterprise Sales,Enterprise,20,240,4800,720,4080
+ORD-5006,2026-03-21,UltraWide 34" Display,Electronics,Latin America,Direct Web,Mid-Market,6,680,4080,2488,1592
+ORD-5007,2026-04-11,SmartStanding Desk Duo,Office Furniture,North America,Enterprise Sales,Enterprise,10,790,7900,4345,3555
+ORD-5008,2026-04-27,RackServer Mini Node,Networking,Asia Pacific,Partner Retail,Enterprise,4,1120,4480,2778,1702
+ORD-5009,2026-05-15,NoiseCancel Studio Headset,Accessories,Europe,Marketplace,SMB,18,260,4680,2153,2527
+ORD-5010,2026-06-03,ProBook X1 Workstation,Electronics,North America,Direct Web,Mid-Market,7,1499,10493,6086,4407
+ORD-5011,2026-07-18,CloudSuite Enterprise License,Software & SaaS,Asia Pacific,Enterprise Sales,Enterprise,25,420,10500,1890,8610
+ORD-5012,2026-08-29,4K Conference Camera Bar,Electronics,Europe,Partner Retail,Mid-Market,9,395,3555,1706,1849
+ORD-5013,2026-09-12,EdgeRouter Mesh Gateway,Networking,Latin America,Direct Web,SMB,11,310,3410,1671,1739
+ORD-5014,2026-10-24,SmartStanding Desk Duo,Office Furniture,North America,Enterprise Sales,Enterprise,14,790,11060,6083,4977
+ORD-5015,2026-11-19,ProBook X1 Workstation,Electronics,Europe,Enterprise Sales,Enterprise,12,1499,17988,10433,7555
+ORD-5016,2026-12-01,Analytics Pro Annual Seat,Software & SaaS,North America,Direct Web,Enterprise,30,240,7200,1080,6120
