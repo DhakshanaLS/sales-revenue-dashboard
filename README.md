@@ -1,36 +1,92 @@
-# Sales & Revenue Analysis Dashboard
+# 📊 Sales Revenue Dashboard
 
-An interactive web-based Sales & Revenue Analysis Dashboard built with React, Vite, Chart.js, and SheetJS (`xlsx`).
+## About the Project
 
-## Key Features
+Sales Revenue Dashboard is an interactive data visualization application designed to analyze sales performance and provide meaningful revenue insights. It helps users understand business performance through visual charts, key performance indicators, sales records, and interactive filtering options.
 
-- **Import Data from Excel, CSV, JSON, or Database**:
-  - Drag-and-drop `.xlsx`, `.xls`, `.csv`, `.tsv`, or `.json` files with automatic column detection.
-  - Built-in SQL `WHERE` query runner and REST JSON endpoint connector.
-  - Downloadable sample CSV template (`public/sample-sales-data.csv`) and two built-in realistic 2026 sample datasets.
-- **KPI Tracking**:
-  - Total Revenue, Gross Profit & Margin %, Total Sales (Units), Average Order Value (AOV), and Order Count with period-over-period growth deltas.
-- **Interactive Charts & Cross-Filtering**:
-  - Revenue & Profit Trends (Area / Bar toggle + Week / Month / Quarter granularity).
-  - Top-Performing Products (Top 5 / 6 / 10 toggle + click bar to cross-filter).
-  - Category Share Doughnut (click slice to filter by category).
-  - Regional Revenue & Margin comparison (click bar to filter by region).
-- **Interactive Slicers**:
-  - Date range picker, quick period presets (`All 2026`, `Q1`–`Q4`, `H2`), live search, and multi-select Region, Category, Sales Channel, and Customer Segment slicers.
-- **Business Insights & Export**:
-  - Dynamic insights summary, sortable Product Performance & Order Ledger tables, CSV export, print layout, and Light/Dark mode.
+The dashboard provides an easy-to-use interface for exploring sales data, monitoring important metrics, and identifying useful business insights.
 
-## Local Development
+## 🌐 Live Demo
+
+Live Demo:http://localhost:4173/
+
+## ✨ Features
+
+- 📈 Interactive Sales Charts and Visualizations
+- 💰 Key Performance Indicator (KPI) Dashboard
+- 📋 Sales Data Table
+- 📂 Import Sales Data
+- 🔍 Interactive Filters and Slicers
+- 💡 Sales Insights and Analysis
+- 📊 Revenue Performance Monitoring
+- 🎨 User-Friendly Dashboard Interface
+
+## 🛠️ Technologies Used
+
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+- CSV Data
+
+## 📁 Project Structure
+
+```text
+sales-revenue-dashboard/
+│
+├── public/
+├── src/
+│   ├── ChartsGrid.jsx
+│   ├── DataTable.jsx
+│   ├── Header.jsx
+│   ├── ImportModal.jsx
+│   ├── InsightsPanel.jsx
+│   ├── KpiGrid.jsx
+│   ├── SlicerBar.jsx
+│   └── sample-sales-data.csv
+│
+├── index.html
+├── package.json
+├── package-lock.json
+├── vite.config.js
+└── README.md
+```
+
+## 🚀 Installation and Setup
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/DhakshanaLS/sales-revenue-dashboard.git
+```
+
+2. Navigate to the project folder:
+
+```bash
+cd sales-revenue-dashboard
+```
+
+3. Install dependencies:
 
 ```bash
 npm install
+```
+
+4. Start the development server:
+
+```bash
 npm run dev
 ```
 
-## Build & Deploy (for your public output link)
+5. Open the local URL shown in your terminal.
 
-```bash
-npm run build
-```
 
-Push this folder to a GitHub repository and import it on **Vercel** or **Netlify** (or deploy `dist/` via GitHub Pages) to generate a live public URL.
+
+## 👩‍💻 Author
+
+**Dhakshana L S**
+
+GitHub: https://github.com/DhakshanaLS
+
+
